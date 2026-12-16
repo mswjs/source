@@ -28,9 +28,9 @@ const entities = {
     status: expect.stringMatching(/^(available|pending|sold)$/),
   },
   order: {
-    id: 42,
-    petId: 100,
-    quantity: 72,
+    id: 10,
+    petId: 198772,
+    quantity: 7,
     shipDate: expect.stringMatching(
       /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d+?Z$/,
     ),
@@ -38,14 +38,14 @@ const entities = {
     complete: expect.any(Boolean),
   },
   user: {
-    id: 42,
-    email: 'abaft',
-    firstName: 'fooey',
-    lastName: 'fully',
-    password: 'lined',
-    phone: 'waste',
-    userStatus: 81,
-    username: 'wetly',
+    id: 10,
+    email: 'john@email.com',
+    firstName: 'John',
+    lastName: 'James',
+    password: 12345,
+    phone: 12345,
+    userStatus: 1,
+    username: 'theUser',
   },
 }
 
