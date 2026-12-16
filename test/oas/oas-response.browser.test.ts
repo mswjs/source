@@ -43,8 +43,8 @@ it('generates request handlers in the browser', async () => {
         statusText: 'OK',
         headers: expect.arrayContaining([['content-type', 'application/json']]),
         body: JSON.stringify({
-          firstName: 'fully',
-          lastName: 'until',
+          firstName: 'yowza',
+          lastName: 'zowie',
         }),
       },
     },
